@@ -126,7 +126,7 @@ st.markdown(
 )
 
 with st.sidebar:
-    st.header("🔑 API Configuration")
+    st.header("API Configuration")
 
     vt_key = st.text_input(
         "VirusTotal API Key",
@@ -134,7 +134,7 @@ with st.sidebar:
         help="Required for URL reputation checks.",
     )
     st.caption(
-        "👉 Get a free [VirusTotal API Key](https://virustotal.com)"
+        "Get a free [VirusTotal API Key](https://https://www.virustotal.com/gui/user/Beske/apikey)"
     )
 
     gemini_key = st.text_input(
@@ -143,7 +143,7 @@ with st.sidebar:
         help="Required for Tier 2 SOC AI triage analysis.",
     )
     st.caption(
-        "👉 Get a free [Google Gemini API Key](https://google.com)"
+        "Get a free [Google Gemini API Key](https://aistudio.google.com/api-keys)"
     )
 
     st.info(
