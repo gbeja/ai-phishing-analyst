@@ -126,12 +126,30 @@ st.markdown(
 )
 
 with st.sidebar:
-    st.header("API Configuration")
-    vt_key = st.text_input("VirusTotal API Key", type="password")
-    gemini_key = st.text_input("Google Gemini API Key", type="password")
+    st.header("🔑 API Configuration")
+
+    vt_key = st.text_input(
+        "VirusTotal API Key",
+        type="password",
+        help="Required for URL reputation checks.",
+    )
+    st.caption(
+        "👉 Get a free [VirusTotal API Key](https://virustotal.com)"
+    )
+
+    gemini_key = st.text_input(
+        "Google Gemini API Key",
+        type="password",
+        help="Required for Tier 2 SOC AI triage analysis.",
+    )
+    st.caption(
+        "👉 Get a free [Google Gemini API Key](https://google.com)"
+    )
+
     st.info(
         "Keys are used only for this session and are never saved to disk."
     )
+
 
 uploaded_file = st.file_uploader("Upload an .eml file", type=["eml"])
 default_sample = """From: "PayPal Security" <alert@paypa1-support-verify.com>
