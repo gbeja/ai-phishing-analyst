@@ -134,7 +134,7 @@ with st.sidebar:
         help="Required for URL reputation checks.",
     )
     st.caption(
-        "Get a free [VirusTotal API Key](https://https://www.virustotal.com/gui/user/Beske/apikey)"
+        "Get a free [VirusTotal API Key](https://virustotal.com)"
     )
 
     gemini_key = st.text_input(
@@ -145,6 +145,7 @@ with st.sidebar:
     st.caption(
         "Get a free [Google Gemini API Key](https://aistudio.google.com/api-keys)"
     )
+
 
     st.info(
         "Keys are used only for this session and are never saved to disk."
